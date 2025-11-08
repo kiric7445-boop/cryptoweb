@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Крипто Обменник</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Верхнее меню -->
+    <nav class="top-menu">
+        <div class="menu-container">
+            <div class="menu-icon">
+                <img src="menu-icon.png" alt="Меню" class="menu-icon-image">
+            </div>
+            <div class="menu-item active">Главное</div>
+            <div class="menu-item">Контакты</div>
+            <div class="menu-item">О нас</div>
+            <div class="menu-item">FAQ</div>
+            <div class="menu-divider"></div>
+            <div class="menu-item exchange-btn-menu">Обмен</div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Текст "Финансовая работа" с иконкой -->
+        <div class="financial-work-text">
+            <div class="financial-work-icon">
+                <img src="your-image.png" alt="Иконка" class="icon-image">
+            </div>
+            Финансовая работа
+        </div>
+        
+        <!-- Белый текст -->
+        <div class="white-text">Быстро, безопасно и удобно</div>
+        <div class="sub-text">обменяйте криптовалюту</div>
+        
+        <div class="exchange-card">
+            <div class="exchange-form">
+                <div class="input-wrapper">
+                    <div class="input-group top-input">
+                        <div class="input-with-currency">
+                            <div class="input-content">
+                                <div class="input-label orange-label">Отдаю</div>
+                                <input type="text" value="0.056" class="amount-input">
+                            </div>
+                            <div class="currency-selector">
+                                <button class="currency-btn" onclick="toggleDropdown('from')">
+                                    <div class="currency-with-icon">
+                                        <div class="currency-icon btc-icon"></div>
+                                        <span class="currency-text">BTC</span>
+                                    </div>
+                                    <span class="dropdown-arrow">▼</span>
+                                </button>
+                                <div class="dropdown-menu" id="dropdown-from">
+                                    <div class="currency-option" onclick="selectCurrency('from', 'BTC')">
+                                        <div class="currency-icon btc-icon"></div>
+                                        BTC
+                                    </div>
+                                    <div class="currency-option" onclick="selectCurrency('from', 'ETH')">
+                                        <div class="currency-icon eth-icon"></div>
+                                        ETH
+                                    </div>
+                                    <div class="currency-option" onclick="selectCurrency('from', 'USDT')">
+                                        <div class="currency-icon usdt-icon"></div>
+                                        USDT
+                                    </div>
+                                    <div class="currency-option" onclick="selectCurrency('from', 'LTC')">
+                                        <div class="currency-icon ltc-icon"></div>
+                                        LTC
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Оранжевый круг -->
+                    <div class="circle-container">
+                        <div class="background-circle"></div>
+                        <div class="orange-circle">
+                            <div class="arrows-wrapper">
+                                <span class="circle-arrow up">↑</span>
+                                <span class="circle-arrow down">↓</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group bottom-input">
+                        <div class="input-with-currency">
+                            <div class="input-content">
+                                <div class="input-label orange-label">Получаю</div>
+                                <input type="text" value="0" class="amount-input">
+                            </div>
+                            <div class="currency-selector">
+                                <button class="currency-btn" onclick="toggleDropdown('to')">
+                                    <div class="currency-with-icon">
+                                        <div class="currency-icon eth-icon"></div>
+                                        <span class="currency-text">ETH</span>
+                                    </div>
+                                    <span class="dropdown-arrow">▼</span>
+                                </button>
+                                <div class="dropdown-menu" id="dropdown-to">
+                                    <div class="currency-option" onclick="selectCurrency('to', 'BTC')">
+                                        <div class="currency-icon btc-icon"></div>
+                                        BTC
+                                    </div>
+                                    <div class="currency-option" onclick="selectCurrency('to', 'ETH')">
+                                        <div class="currency-icon eth-icon"></div>
+                                        ETH
+                                    </div>
+                                    <div class="currency-option" onclick="selectCurrency('to', 'USDT')">
+                                        <div class="currency-icon usdt-icon"></div>
+                                        USDT
+                                    </div>
+                                    <div class="currency-option" onclick="selectCurrency('to', 'LTC')">
+                                        <div class="currency-icon ltc-icon"></div>
+                                        LTC
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="exchange-btn">Обменять</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
